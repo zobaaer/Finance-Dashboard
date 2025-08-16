@@ -1,0 +1,5 @@
+{
+  "name": "Finance Dashboard Pro",
+  "description": "An advanced financial dashboard to visualize and analyze personal bank data from a CSV file. It features balance evolution tracking and a detailed monthly expenses overview with interactive charts and tables.",
+  "requestFramePermissions": []
+}
